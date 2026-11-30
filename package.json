@@ -102,6 +102,7 @@
     { "name": "minify-html", "title": "Minify HTML", "subtitle": "Hexkit", "description": "Strip whitespace from an HTML document.", "mode": "view", "icon": "extension-icon.png" },
     { "name": "minify-javascript", "title": "Minify JavaScript", "subtitle": "Hexkit", "description": "Minify a JavaScript snippet.", "mode": "view", "icon": "extension-icon.png" },
 
+    { "name": "generate-x509", "title": "Generate Self-Signed Certificate", "subtitle": "Hexkit", "description": "Create a self-signed X.509 certificate and private key for local TLS — opens the desktop tool with the hostname prefilled.", "mode": "view", "icon": "extension-icon.png" },
     { "name": "pgp-keygen", "title": "Generate PGP Key Pair", "subtitle": "Hexkit", "description": "Generate an Ed25519 + Curve25519 OpenPGP key pair — opens the desktop tool with the user ID prefilled.", "mode": "view", "icon": "extension-icon.png" },
     { "name": "pgp-encrypt", "title": "PGP Encrypt", "subtitle": "Hexkit", "description": "Encrypt a message to an OpenPGP public key — opens the desktop tool with the plaintext prefilled.", "mode": "view", "icon": "extension-icon.png" },
     { "name": "pgp-decrypt", "title": "PGP Decrypt", "subtitle": "Hexkit", "description": "Decrypt an OpenPGP message — opens the desktop tool with the ciphertext prefilled.", "mode": "view", "icon": "extension-icon.png" },
